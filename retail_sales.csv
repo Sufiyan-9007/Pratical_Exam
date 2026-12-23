@@ -1,0 +1,5 @@
+date,product,category,qty,price,sales
+2026-01-01,pen,stationery,10,10,1000.0
+2026-01-02,shirt,clothing,20,500,1000.0
+2026-01-03,mouse,elctronics,5,650,3250.0
+2026-01-04,shirt,clothing,45,500,1550.0
